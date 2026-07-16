@@ -1,0 +1,47 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 420 320"
+>
+
+    <!-- Heart Outline -->
+    <path
+        d="M210 285
+           C120 220 50 165 50 95
+           C50 45 90 20 135 20
+           C170 20 195 40 210 65
+           C225 40 250 20 285 20
+           C330 20 370 45 370 95
+           C370 165 300 220 210 285"
+        fill="none"
+        stroke="#D46A8C"
+        stroke-width="5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+
+    <!-- Welcome -->
+    <text
+        x="210"
+        y="135"
+        text-anchor="middle"
+        font-size="24"
+        fill="#D46A8C"
+        font-family="Cormorant Garamond"
+        letter-spacing="1"
+    >
+        Welcome,
+    </text>
+
+    <!-- Livies -->
+    <text
+        x="210"
+        y="185"
+        text-anchor="middle"
+        font-size="42"
+        fill="#D46A8C"
+        font-family="Great Vibes"
+    >
+        Livies
+    </text>
+
+</svg>

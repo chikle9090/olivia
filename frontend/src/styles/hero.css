@@ -1,0 +1,213 @@
+.hero{
+    position:relative;
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+/* ========================= */
+/* Hero Text */
+/* ========================= */
+
+.hero-text{
+
+    position:absolute;
+
+    top:5%;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    text-align:center;
+
+    z-index:10;
+}
+
+.hero-text h1{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:72px;
+
+    font-weight:400;
+
+    color:#D97C98;
+
+    line-height:1;
+
+}
+
+.hero-text h2{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-style:italic;
+
+    font-size:42px;
+
+    color:white;
+
+    margin-top:10px;
+
+}
+
+/* ========================= */
+/* Record Section */
+/* ========================= */
+
+.record-section{
+    position:absolute;
+
+    top:55%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:55px;
+
+    z-index:50;
+}
+
+/* ========================= */
+/* Record */
+/* ========================= */
+
+.record-container{
+
+    position:relative;
+
+    width:420px;
+
+    height:320px;
+
+}
+
+.album-cover{
+
+    position:absolute;
+
+    width:250px;
+
+    left:40px;
+
+    top:35px;
+
+    z-index:2;
+
+}
+
+.vinyl{
+
+    position:absolute;
+
+    width:240px;
+
+    left:200px;
+
+    top:50px;
+
+    z-index:1;
+
+    animation:spin 10s linear infinite;
+
+}
+
+/* ========================= */
+/* Heart */
+/* ========================= */
+
+.heart-button{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-top:20px;
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:0;
+
+    z-index:100;
+
+}
+.heart-svg{
+
+    width:220px;
+
+    height:190px;
+
+    overflow:visible;
+
+    display:block;
+
+}
+
+.heart-button:hover .heart-svg{
+
+    animation:heartbeat .8s ease infinite;
+
+}
+
+.heart-text{
+
+    fill:white;
+
+    font-size:66px;
+
+    font-family:"Great Vibes",cursive;
+
+}
+
+/* ========================= */
+/* Vinyl */
+/* ========================= */
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+@keyframes heartbeat{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+    100%{
+        transform:scale(1);
+    }
+}

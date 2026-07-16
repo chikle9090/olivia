@@ -1,0 +1,24 @@
+:root{
+
+  /* Album Colors */
+
+  --sky-light: #dff3ff;
+  --sky-main: #b8e4ff;
+  --sky-dark: #91cbe8;
+
+  --pink-light: #ffd8e8;
+  --pink-main: #ffb8d0;
+
+  --white: #ffffff;
+
+  --text-dark: #2c2c2c;
+
+  /* Shadows */
+
+  --shadow-soft: 0 10px 40px rgba(0,0,0,0.08);
+
+  /* Border Radius */
+
+  --radius: 20px;
+
+}
